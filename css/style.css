@@ -1,0 +1,12 @@
+body{ 
+    background-color: lightgrey;
+    color:red;}
+h1,h2,h3{ color:green;
+text-align: center;
+text-decoration:underline;
+}
+div{ 
+    background-color: yellow;
+color:blue;
+width:600px;
+height:250px;}
